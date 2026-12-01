@@ -2,7 +2,7 @@
  "heartbeat": "2026-11-26T13:55:17+00:00",
  "sources": {
   "Euclides Network - events": {
-   "fails": 0,
+   "fails": 1,
    "seen": [
     "a5958adf8adb39e8",
     "09d6e77c8635c477",
@@ -43,7 +43,7 @@
    ]
   },
   "Euclides Network - news": {
-   "fails": 0,
+   "fails": 1,
    "seen": []
   },
   "ISEC Coimbra - BIP in Embedded Systems": {
@@ -611,7 +611,11 @@
     "15600",
     "15601",
     "15571",
-    "15595"
+    "15595",
+    "15603",
+    "15607",
+    "15591",
+    "15594"
    ]
   },
   "Web search: \"BIP\" 2027 embedded OR \"C++\" OR ROS": {
@@ -669,7 +673,8 @@
   "Web search: \"embedded systems\" \"summer school\" 2027": {
    "fails": 0,
    "seen": [
-    "dace5839d7c1e899"
+    "dace5839d7c1e899",
+    "b4415669409178cd"
    ]
   },
   "Web search: \"embedded world\" \"Student Day\" 2027": {
