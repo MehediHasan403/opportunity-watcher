@@ -2,7 +2,7 @@
  "heartbeat": "2026-12-04T01:07:50+00:00",
  "sources": {
   "Euclides Network - events": {
-   "fails": 0,
+   "fails": 1,
    "seen": [
     "a5958adf8adb39e8",
     "09d6e77c8635c477",
@@ -45,7 +45,7 @@
    ]
   },
   "Euclides Network - news": {
-   "fails": 0,
+   "fails": 1,
    "seen": []
   },
   "ISEC Coimbra - BIP in Embedded Systems": {
