@@ -728,7 +728,7 @@
   },
   "embedded world - Student Day": {
    "fails": 0,
-   "hash": "408d3224a1fd54cd845f6d58e23166f643ee08bd408f21d9e3ac671811fe2901",
+   "hash": "61fac4ced661b52bfdcb353ea816b315b1025b2294e064a11d4c17fb924b6078",
    "lines": [
     "Student Day | embedded world",
     "skip navigation",
@@ -739,8 +739,8 @@
     "Get your ticket now",
     "Book your stand",
     "language",
-    "ENGLISH",
     "DEUTSCH",
+    "ENGLISH",
     "16 – 18.3.2027 // Nuremberg, Germany",
     "search",
     "Student Day",
