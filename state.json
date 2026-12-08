@@ -2,7 +2,7 @@
  "heartbeat": "2026-12-04T01:07:50+00:00",
  "sources": {
   "Euclides Network - events": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "a5958adf8adb39e8",
     "09d6e77c8635c477",
@@ -45,7 +45,7 @@
    ]
   },
   "Euclides Network - news": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "ISEC Coimbra - BIP in Embedded Systems": {
@@ -728,7 +728,7 @@
   },
   "embedded world - Student Day": {
    "fails": 0,
-   "hash": "61fac4ced661b52bfdcb353ea816b315b1025b2294e064a11d4c17fb924b6078",
+   "hash": "408d3224a1fd54cd845f6d58e23166f643ee08bd408f21d9e3ac671811fe2901",
    "lines": [
     "Student Day | embedded world",
     "skip navigation",
@@ -739,8 +739,8 @@
     "Get your ticket now",
     "Book your stand",
     "language",
-    "DEUTSCH",
     "ENGLISH",
+    "DEUTSCH",
     "16 – 18.3.2027 // Nuremberg, Germany",
     "search",
     "Student Day",
