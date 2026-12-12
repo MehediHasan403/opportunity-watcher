@@ -50,7 +50,7 @@
    "seen": []
   },
   "ISEC Coimbra - BIP in Embedded Systems": {
-   "fails": 0,
+   "fails": 1,
    "hash": "51e7a1f2b5482f4f88ed0ff248290d234247a80acf89c4e907039fa83662e1a1",
    "lines": [
     "Blended Intensive Programme in Embedded Systems",
@@ -631,7 +631,18 @@
     "15617",
     "15614",
     "15620",
-    "15618"
+    "15618",
+    "15626",
+    "15619",
+    "15635",
+    "15631",
+    "15630",
+    "15629",
+    "15632",
+    "15615",
+    "15628",
+    "15634",
+    "15627"
    ]
   },
   "Web search: \"BIP\" 2027 embedded OR \"C++\" OR ROS": {
