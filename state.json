@@ -2,7 +2,7 @@
  "heartbeat": "2026-12-11T10:16:06+00:00",
  "sources": {
   "Euclides Network - events": {
-   "fails": 1,
+   "fails": 2,
    "seen": [
     "a5958adf8adb39e8",
     "09d6e77c8635c477",
@@ -46,7 +46,7 @@
    ]
   },
   "Euclides Network - news": {
-   "fails": 1,
+   "fails": 2,
    "seen": []
   },
   "ISEC Coimbra - BIP in Embedded Systems": {
@@ -759,7 +759,7 @@
   },
   "embedded world - Student Day": {
    "fails": 0,
-   "hash": "408d3224a1fd54cd845f6d58e23166f643ee08bd408f21d9e3ac671811fe2901",
+   "hash": "09b2492740134cb5415daab85330b5c1260ffd9c511acda67472da2a5b730585",
    "lines": [
     "Student Day | embedded world",
     "skip navigation",
@@ -770,8 +770,8 @@
     "Get your ticket now",
     "Book your stand",
     "language",
-    "ENGLISH",
     "DEUTSCH",
+    "ENGLISH",
     "16 – 18.3.2027 // Nuremberg, Germany",
     "search",
     "Student Day",
@@ -787,10 +787,6 @@
     "Programme – Your Day at embedded world",
     "Look forward to an inspiring morning programme and plenty of ideas for how to spend your afternoon. The program for Student Day at embedded world 2027 will be available here shortly.",
     "Impressions from Student Day 2026",
-    "Student Day Sponsors 2026",
-    "EDGE IMPULSE",
-    "pls Development Tools",
-    "VDE YOUNG NET",
     "Your contact",
     "embedded world team",
     "Send email"
