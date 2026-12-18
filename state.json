@@ -2,7 +2,7 @@
  "heartbeat": "2026-12-11T10:16:06+00:00",
  "sources": {
   "Euclides Network - events": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "a5958adf8adb39e8",
     "09d6e77c8635c477",
@@ -46,11 +46,11 @@
    ]
   },
   "Euclides Network - news": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "ISEC Coimbra - BIP in Embedded Systems": {
-   "fails": 1,
+   "fails": 0,
    "hash": "51e7a1f2b5482f4f88ed0ff248290d234247a80acf89c4e907039fa83662e1a1",
    "lines": [
     "Blended Intensive Programme in Embedded Systems",
