@@ -668,7 +668,13 @@
     "15658",
     "15656",
     "15650",
-    "15654"
+    "15654",
+    "15659",
+    "15663",
+    "15667",
+    "15666",
+    "15665",
+    "15664"
    ]
   },
   "Web search: \"BIP\" 2027 embedded OR \"C++\" OR ROS": {
@@ -689,11 +695,15 @@
   },
   "Web search: \"Blended Intensive Programme\" IoT OR robotics 2027": {
    "fails": 0,
-   "seen": []
+   "seen": [
+    "335569b33c91fd2b"
+   ]
   },
   "Web search: \"Blended Intensive Programme\" IoT OR robotics OR microcontroller": {
    "fails": 0,
-   "seen": []
+   "seen": [
+    "335569b33c91fd2b"
+   ]
   },
   "Web search: \"Blended Intensive Programme\" embedded systems": {
    "fails": 0,
@@ -766,21 +776,9 @@
   },
   "embedded world - Student Day": {
    "fails": 0,
-   "hash": "09b2492740134cb5415daab85330b5c1260ffd9c511acda67472da2a5b730585",
+   "hash": "5c9da82b7b8e0063a37b6df8110539aaa4b0c239165e0b0511561efe69139064",
    "lines": [
     "Student Day | embedded world",
-    "skip navigation",
-    "star",
-    "Bookmarks",
-    "mail",
-    "Contact",
-    "Get your ticket now",
-    "Book your stand",
-    "language",
-    "DEUTSCH",
-    "ENGLISH",
-    "16 – 18.3.2027 // Nuremberg, Germany",
-    "search",
     "Student Day",
     "next-generation@embedded-world",
     "Programme",
@@ -796,7 +794,28 @@
     "Impressions from Student Day 2026",
     "Your contact",
     "embedded world team",
-    "Send email"
+    "Send email",
+    "Do you have questions?",
+    "Use our",
+    "Chatbot for exhibitors",
+    "and receive the information you need quickly and easily.",
+    "Ask your question now!",
+    "close",
+    "embedded-world@nuernbergmesse.de",
+    "+49 9 11 86 06-88 30",
+    "place",
+    "NürnbergMesse GmbH",
+    "Messezentrum 1",
+    "90471 Nürnberg, Germany",
+    "Imprint",
+    "Data Protection",
+    "Declaration on accessibility",
+    "Opening times",
+    "Tuesday, 16.3.2027: 09:00 – 18:00",
+    "Wednesday, 17.3.2027: 09:00 – 18:00",
+    "Thursday, 18.3.2027: 09:00 – 17:00",
+    "FAQ about embedded world",
+    "Copyright © 2026 NürnbergMesse GmbH"
    ]
   }
  }
