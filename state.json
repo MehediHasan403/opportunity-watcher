@@ -2,7 +2,7 @@
  "heartbeat": "2026-12-25T15:44:45+00:00",
  "sources": {
   "Euclides Network - events": {
-   "fails": 1,
+   "fails": 2,
    "seen": [
     "a5958adf8adb39e8",
     "09d6e77c8635c477",
@@ -46,7 +46,7 @@
    ]
   },
   "Euclides Network - news": {
-   "fails": 1,
+   "fails": 2,
    "seen": []
   },
   "ISEC Coimbra - BIP in Embedded Systems": {
@@ -674,67 +674,80 @@
     "15667",
     "15666",
     "15665",
-    "15664"
+    "15664",
+    "15680",
+    "15673",
+    "15668",
+    "15681",
+    "15671",
+    "15679",
+    "15670",
+    "15657",
+    "15675",
+    "15669",
+    "15677",
+    "15676",
+    "15532"
    ]
   },
   "Web search: \"BIP\" 2027 embedded OR \"C++\" OR ROS": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"BIP\" 2027 embedded OR microcontroller OR ROS": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"Blended Intensive Program\" embedded": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"Blended Intensive Programme\" \"C++\" OR firmware OR FPGA": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"Blended Intensive Programme\" IoT OR robotics 2027": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "335569b33c91fd2b"
    ]
   },
   "Web search: \"Blended Intensive Programme\" IoT OR robotics OR microcontroller": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "335569b33c91fd2b"
    ]
   },
   "Web search: \"Blended Intensive Programme\" embedded systems": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"C++ User Group\" Düsseldorf OR Aachen OR Bochum OR Köln": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"Erasmus+\" BIP \"electrical engineering\" OR \"computer engineering\" 2027": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"Hochschule Rhein-Waal\" OR \"Rhine-Waal University\" BIP OR Erasmus": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"JUGEND für Europa\" digital training": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"ROS 2\" workshop students Germany": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"Rhine-Waal University\" OR \"Hochschule Rhein-Waal\" short-term mobility": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: \"embedded systems\" \"summer school\" 2027": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "dace5839d7c1e899",
     "b4415669409178cd",
@@ -742,28 +755,28 @@
    ]
   },
   "Web search: \"embedded world\" \"Student Day\" 2027": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "f805ded4a9d305e7"
    ]
   },
   "Web search: \"training course\" \"digital youth work\" Erasmus+ 2027": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: SALTO training course digital OR AI OR ICT 2027": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "cba694d6af9ac547",
     "648bae6a3ec696f5"
    ]
   },
   "Web search: embedded \"C++\" workshop students Germany free": {
-   "fails": 1,
+   "fails": 0,
    "seen": []
   },
   "Web search: hackathon embedded OR IoT students Germany 2027": {
-   "fails": 1,
+   "fails": 0,
    "seen": [
     "229bd1a0cfdc8413",
     "54f9da17f77eaa0d",
